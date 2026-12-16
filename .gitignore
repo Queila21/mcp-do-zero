@@ -1,0 +1,14 @@
+# dependências e código compilado (são gerados com npm install / npm run server:build)
+node_modules/
+build/
+
+# segredos: NUNCA enviar
+.env
+.env.*
+!.env.example
+
+# sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

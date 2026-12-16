@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Maria Silva",
+    "email": "maria@example.com",
+    "address": "Rua das Flores, 123",
+    "phone": "(11) 91234-5678"
+  },
+  {
+    "id": 2,
+    "name": "teste001",
+    "email": "teste001@gmail.com",
+    "address": "000124544",
+    "phone": "669999999"
+  },
+  {
+    "id": 3,
+    "name": "ana",
+    "email": "ana@email.com",
+    "address": "rua b,20",
+    "phone": "11999999"
+  },
+  {
+    "id": 4,
+    "name": "Ana Souza",
+    "email": "ana@email.com",
+    "address": "Rua Azul 50",
+    "phone": "(21) 98888-7777"
+  },
+  {
+    "id": 5,
+    "name": "Carlos Eduardo Silva",
+    "email": "carlos.silva@emailficticio.com",
+    "address": "Rua das Flores, 123, Apto 42, Centro, São Paulo - SP, 01001-000",
+    "phone": "+55 (11) 98765-4321"
+  }
+]

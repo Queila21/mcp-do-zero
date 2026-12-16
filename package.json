@@ -1,0 +1,29 @@
+{
+  "name": "meu-mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server:build": "tsc",
+    "server:dev": "tsx src/server.ts",
+    "server:inspect": "npx @modelcontextprotocol/inspector npm run server:dev",
+    "client:dev": "tsx src/client.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.143",
+    "@inquirer/prompts": "^8.8.2",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ai": "^7.1.9",
+    "dotenv": "^18.0.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
